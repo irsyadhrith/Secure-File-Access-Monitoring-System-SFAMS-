@@ -1,0 +1,3 @@
+<FilesMatch "^\.|\.(sql|key|pem|yml|lnk)$|^Dockerfile$">
+    Require all denied
+</FilesMatch>
